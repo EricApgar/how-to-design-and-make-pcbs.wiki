@@ -10,3 +10,5 @@ Welcome to the EagleNotes wiki!
         * Imagine that you are standing on a bridge and someone wrote the letter "C" on the underside (bottom layer) of the bridge. If you made the top layer of the bridge (the part you're standing on) transparent and looked through to see the letter "C", the "C" would appear backwards from your top down view because whoever wrote it on the bottom of the bridge wrote it the correct way relative to someone underneath the bridge looking up.
         * This means that top layer components appear with the correct orientation, and bottom layer components will appear mirrored.
 * Right Click a piece when moving it to rotate it 90 degrees.
+* When placing via's, in order to connect a wire to a via the via must be named the same as the wire you want to connect to.
+    * Zoom in far enough and you will see the pin and wire names on the components.
