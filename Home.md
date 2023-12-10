@@ -1,5 +1,7 @@
 Welcome to the EagleNotes wiki!
 
+These are a bunch of loose notes for random issues I encountered when designing circuits in Eagle.
+
 # Notes:
 
 * Eagle will connect (via air wire in Board View) two components that have pins that share the same name that are not connected in the Schematic View.
