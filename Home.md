@@ -1,4 +1,4 @@
-Welcome to the EagleNotes wiki!
+Welcome to the designing-circuits-how-to wiki!
 
 These are a bunch of loose notes for random issues I encountered when designing circuits in Eagle.
 
