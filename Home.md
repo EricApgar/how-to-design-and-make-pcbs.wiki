@@ -1,6 +1,6 @@
 Welcome to the designing-circuits-how-to wiki!
 
-These are a bunch of loose notes for random issues I encountered when designing circuits in Eagle.
+These are a bunch of loose notes for designing circuits in Fusion 360 Electronics Eagle.
 
 # Notes:
 
