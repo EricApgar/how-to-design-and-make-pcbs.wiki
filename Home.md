@@ -16,7 +16,9 @@ These are a bunch of loose notes for designing circuits in Fusion 360 Electronic
     * Zoom in far enough and you will see the pin and wire names on the components.
 
 # PCB Footprints
-Sometimes you buy a part from Adafruit or somewhere else and you want to use it in your circuit but you can't find the circuit footprint for this part. How do you fix this?
+Sometimes you buy a part from Adafruit or somewhere else and you want to use it in your circuit but you can't find the circuit footprint for this part. The footprint has the information of the schematic representation for the part (so you can actually add it as a component in your design) and the board layout for the part (the size dimensions and spacing of leads, etc. so you can make a board that will compatible with the part when it's printed).
+
+How do you fix this?
 
 1. If you're buying from Adafruit, go see if you can find the part on Mouser, then download their part files.
     * Mouser has a filter for Adafruit components which is much better than just plain searching for the part on Mouser via the search which may not find it at first.
