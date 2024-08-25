@@ -12,8 +12,11 @@ These are a bunch of loose notes for designing circuits in Fusion 360 Electronic
         * Imagine that you are standing on a bridge and someone wrote the letter "C" on the underside (bottom layer) of the bridge. If you made the top layer of the bridge (the part you're standing on) transparent and looked through to see the letter "C", the "C" would appear backwards from your top down view because whoever wrote it on the bottom of the bridge wrote it the correct way relative to someone underneath the bridge looking up.
         * This means that top layer components appear with the correct orientation, and bottom layer components will appear mirrored.
 * Right Click a piece when moving it to rotate it 90 degrees.
+
+### Vias
 * When placing via's, in order to connect a wire to a via the via must be named the same as the wire you want to connect to.
     * Zoom in far enough and you will see the pin and wire names on the components.
+* To place a via in Fusion 360, do "Alt + v".
 
 # PCB Footprints
 Sometimes you buy a part from Adafruit or somewhere else and you want to use it in your circuit but you can't find the circuit footprint for this part. The footprint has the information of the schematic representation for the part (so you can actually add it as a component in your design) and the board layout for the part (the size dimensions and spacing of leads, etc. so you can make a board that will compatible with the part when it's printed).
