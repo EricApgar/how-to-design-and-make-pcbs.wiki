@@ -25,4 +25,7 @@ Sometimes you buy a part from Adafruit or somewhere else and you want to use it 
         * There will be a ton of folders in the download after extracting the files, but there should be an Eagle folder with an ".lbr" file.
         * Upload the library file for that part to Fusion 360.
             * The menu for placing components should have a button to add your own library from disk. Do that and navigate to the .lbr file for the part and then you should see it pop up as a placeable component in Fusion 360.
+                * It's a little annoying that the part will get loaded as an individual component as opposed to being a part of the Adafruit library, but it's not a huge deal honestly. Just makes it slightly annoying to deal with if you're trying to filter libraries in Fusion 360.
+2. Adafruit has a GitHub with a ton of component footprints, but it can be hard to find the one you want.
+    * They should have the footprint for any part that you buy from them, especially since they often make circuits that use their own components. However, finding the right library file is not trivial. Some libraries haven't been updated in a decade, and they could honestly benefit from a little organization. If I was them, I would have a single library file with every single Adafruit component, which they may have - it just wasn't intuitive to me which repo in their GitHub organization is that repo.
 
