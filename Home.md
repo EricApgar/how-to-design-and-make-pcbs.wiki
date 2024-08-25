@@ -14,3 +14,15 @@ These are a bunch of loose notes for designing circuits in Fusion 360 Electronic
 * Right Click a piece when moving it to rotate it 90 degrees.
 * When placing via's, in order to connect a wire to a via the via must be named the same as the wire you want to connect to.
     * Zoom in far enough and you will see the pin and wire names on the components.
+
+# PCB Footprints
+Sometimes you buy a part from Adafruit or somewhere else and you want to use it in your circuit but you can't find the circuit footprint for this part. How do you fix this?
+
+1. If you're buying from Adafruit, go see if you can find the part on Mouser, then download their part files.
+    * Mouser has a filter for Adafruit components which is much better than just plain searching for the part on Mouser via the search which may not find it at first.
+    * From what I can tell they are a licensed distributor of Adafruit components which means they basically have all of the parts that Adafruit has.
+    * If you find a part on Mouser, there is usually an "ECAD Model" section if you click on the part in the Details. This will download a zip file with all of the related information for that part.
+        * There will be a ton of folders in the download after extracting the files, but there should be an Eagle folder with an ".lbr" file.
+        * Upload the library file for that part to Fusion 360.
+            * The menu for placing components should have a button to add your own library from disk. Do that and navigate to the .lbr file for the part and then you should see it pop up as a placeable component in Fusion 360.
+
