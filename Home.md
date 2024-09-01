@@ -1,8 +1,8 @@
 Welcome to the designing-circuits-how-to wiki!
 
-These are a bunch of loose notes for designing circuits in Fusion 360 Electronics Eagle.
+These are a bunch of loose notes for designing circuits in Fusion 360 Electronics/Eagle.
 
-# Notes:
+# Eagle
 
 * Eagle will connect (via air wire in Board View) two components that have pins that share the same name that are not connected in the Schematic View.
     * It's a "feature" that allows you to implicitly connect 100 components that all need "GND" or "PWR" without having to wire them all together. 
@@ -13,12 +13,17 @@ These are a bunch of loose notes for designing circuits in Fusion 360 Electronic
         * This means that top layer components appear with the correct orientation, and bottom layer components will appear mirrored.
 * Right Click a piece when moving it to rotate it 90 degrees.
 
-### Vias
+# Fusion 360 Electronics
+
+## DRC/Rules
+This is an option in the menu bar. This is how you edit all the trace widths at once before doing auto-routing. It also has spacing presets for a lot of things.
+
+## Vias
 * When placing via's, in order to connect a wire to a via the via must be named the same as the wire you want to connect to.
     * Zoom in far enough and you will see the pin and wire names on the components.
 * To place a via in Fusion 360, do "Alt + v".
 
-# PCB Footprints
+## PCB Footprints
 Sometimes you buy a part from Adafruit or somewhere else and you want to use it in your circuit but you can't find the circuit footprint for this part. The footprint has the information of the schematic representation for the part (so you can actually add it as a component in your design) and the board layout for the part (the size dimensions and spacing of leads, etc. so you can make a board that will compatible with the part when it's printed).
 
 How do you fix this?
@@ -34,3 +39,5 @@ How do you fix this?
 2. Adafruit has a GitHub with a ton of component footprints, but it can be hard to find the one you want.
     * They should have the footprint for any part that you buy from them, especially since they often make circuits that use their own components. However, finding the right library file is not trivial. Some libraries haven't been updated in a decade, and they could honestly benefit from a little organization. If I was them, I would have a single library file with every single Adafruit component, which they may have - it just wasn't intuitive to me which repo in their GitHub organization is that repo.
 
+## Ground Pours
+Always do a ground pour. Select the board outline and copy it to a polygon that you name "GND". Alternatively, you can free hand draw a polygon around your outline if you have a non-traditional board shape (like a circle that you made). Do this for the top and bottom layer. You'll probably have to place a via to connect those two ground planes.
