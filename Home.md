@@ -1,4 +1,4 @@
-Welcome to the designing-circuits-how-to wiki!
+Welcome to the how-to-design-and-make-pcbs wiki!
 
 These are a bunch of loose notes for designing circuits in Fusion 360 Electronics/Eagle.
 
