@@ -27,3 +27,5 @@ This list is also the vice-versa list for Through Hole.
 
 # Summary
 I recommend always doing Surface Mount over Through Hole. Even though it looks like SMT has more cons than pros, their pros are really big. You'll have to spend more money up front but I would rather pay money and have a smooth assembly process than save a few dollars and be frustrated with a longer, messier assembly. Also, this up front cost easily balances out if you do more than one or two boards. OSH Park ships their prototype boards in sets of three, so if there's nothing wrong with your design then you're already set to keep using the same stencil and just buy more boards.  
+
+Also, I don't think "prototype boards" are really helpful in the sense that you shouldn't make something that, if it works, you know you will have to redesign. The prototype phase is you messing around with loose components at your desk on one of those prototyping breadboards with all the holes in them. You do that to confirm the design works, and then you should design with final manufacturing in mind.
