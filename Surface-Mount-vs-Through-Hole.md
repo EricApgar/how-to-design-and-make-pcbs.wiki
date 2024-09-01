@@ -21,7 +21,7 @@ This list is also the vice-versa list for Through Hole.
 * More expensive.
     * A stencil is required for every single new board design to get the right amount of solder paste.
         * A stainless steel stencil from OSH stencils will cost about 15$ not including shipping.
-            * Do NOT use the acrylic stencils - they're flimsy, and it's easy to slip extra paste underneath. Spring for the more expensive stainless steel and just get a good, clean surface. Otherwise the 7$ you saved on the stencil is taxed in frustration and poorly assembled board.
+            * Do NOT use the acrylic stencils - they're flimsy, and it's easy to slip extra paste underneath. Spring for the more expensive stainless steel and just get a good, clean surface. Otherwise the 7$ you saved on the stencil is taxed in frustration and a poorly assembled board.
         * There are some basic boards with large pads and few components that are widely spaced that you can solder by just using paste but this is rare.
         * I have never had good success with "free-handing" it - if components are too close together and the leads are too tiny (see JST-SH 4-pin connectors) then it's impossible to get a small enough amount of solder on the pad and not have it flow over and merge multiple pads.
 
