@@ -1,4 +1,4 @@
-# Quick Start
+# Design
 
 [Hardware Setup](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Hardware-Setup)
 
@@ -6,7 +6,7 @@
 
 [Software Setup](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Software-Setup)
 
-# Miscellaneous
+# Manufacturing
 
 [Install and Manage Python](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python)
 
@@ -15,3 +15,7 @@
 [Audio Recording Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Audio-Recording-Basics)
 
 [Camera Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Camera-Basics)
+
+# Assembly
+
+[PCB Soldering](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Camera-Basics)
