@@ -6,7 +6,7 @@ This list is also the vice-versa list for Through Hole.
 * Much easier to assemble.
     * With a stencil, solder paste, and a hot plate (and maybe hot air rework station), assembling a board becomes a very straightforward and easy process.
         * You need a steady hand for placing the tiny parts appropriately, but it's still quicker and cleaner than trimming leads on components and soldering by hand.
-* If you plan on doing more than a single board, then 
+* If you plan on doing more than a single board, then SMT will save you time (and by extension money) in the long run.
     * If you do a "prototype" design that's through hole just to see if it works, then you basically have to redesign the whole board when you switch to SMT, which negates any time savings by doing a "prototype".
         * The schematic will be the same. You will have to swap out the through hole components for their SMT though, which can be frustrating as sometimes your library in F360 may have a through hole part but not an equivalent SMT part.
         * The board itself though will need to be completely redesigned since all the components are different sizes and may have connection pads in different locations. Board design is by far the bigger effort of the two (schematic vs. board) in designing a PCB, so this is bad.
