@@ -1,9 +1,14 @@
-# Surface Mounting (SMT)
+# Surface Mounting (SMT/SMD)
+This list is also the vice-versa list for Through Hole.
 
 ## Pros
 * Much more compact final designs.
 * Much easier to assemble.
-    * With a stencil, solder paste, and a hot plate, assembling a board becomes a very straightforward and easy process.
+    * With a stencil, solder paste, and a hot plate (and maybe hot air rework station), assembling a board becomes a very straightforward and easy process.
+* If you plan on doing more than a single board, then 
+    * If you do a "prototype" design that's through hole just to see if it works, then you basically have to redesign the whole board when you switch to SMT, which negates any time savings by doing a "prototype".
+        * The schematic will be the same. You will have to swap out the through hole components for their SMT though, which can be frustrating as sometimes your library in F360 may have a through hole part but not an equivalent SMT part.
+        * The board itself though will need to be completely redesigned since all the components are different sizes and may have connection pads in different locations. Board design is by far the bigger effort of the two (schematic vs. board) in designing a PCB, so this is bad.
 
 ## Cons
 * Harder to "debug" a circuit if something isn't working.
@@ -19,11 +24,5 @@
         * There are some basic boards with large pads and few components that are widely spaced that you can solder by just using paste but this is rare.
         * I have never had good success with "free-handing" it - if components are too close together and the leads are too tiny (see JST-SH 4-pin connectors) then it's impossible to get a small enough amount of solder on the pad and not have it flow over and merge multiple pads.
 
-
-Don't ever do through hole if you can avoid it.
-
-
-
-
-
-# Through Hole
+# Summary
+I recommend always doing Surface Mount over Through Hole. Even though it looks like SMT has more cons than pros, their pros are really big. You'll have to spend more money up front but I would rather pay money and have a smooth assembly process than save a few dollars and be frustrated with a longer, messier assembly. Also, this up front cost easily balances out if you do more than one or two boards. OSH Park ships their prototype boards in sets of three, so if there's nothing wrong with your design then you're already set to keep using the same stencil and just buy more boards.  
