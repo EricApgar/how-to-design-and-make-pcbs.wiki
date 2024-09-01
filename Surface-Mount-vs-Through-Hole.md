@@ -1,4 +1,4 @@
-# Surface Mounting (SMT/SMD)
+## Surface Mounting (SMT/SMD) Pros/Cons
 This list is also the vice-versa list for Through Hole.
 
 ## Pros
