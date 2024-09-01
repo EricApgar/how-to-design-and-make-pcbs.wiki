@@ -30,4 +30,4 @@ I recommend always designing PCB's as Surface Mount over Through Hole from the b
 
 Also, I don't think the argument that "this through hole is just for the prototype" is a valid one. "Prototype boards" aren't really helpful in principle. You shouldn't make something that, if it works, you know you will have to redesign. The prototype phase is you messing around with loose components at your desk on one of those prototyping breadboards with all the holes in them. You do that to confirm the design works, and then you should design with final manufacturing in mind.
 
-Design a PCB as SMT from day one, unless you have excellent reasons not to. 
+Design a PCB as SMT from day one, unless you have excellent reasons not to. "I only need a single board, I already have the appropriate components in through hole form, and I don't want to spend money to buy a hot plate and hot air rework station" is probably the only good reason to do through hole.
