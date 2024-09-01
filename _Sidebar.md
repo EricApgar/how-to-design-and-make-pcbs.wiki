@@ -1,21 +1,17 @@
 # Design
 
-[Hardware Setup](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Hardware-Setup)
+[Surface Mount vs. Through Hole]()
 
-[Connecting to the RPi](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Connecting-to-the-RPi)
+[Fusion 360 Electronics](https://github.com/EricApgar/how-to-design-and-make-pcbs/wiki/Fusion-360-Electronics)
 
-[Software Setup](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Software-Setup)
+[Eagle](https://github.com/EricApgar/how-to-design-and-make-pcbs/wiki/Eagle)
 
 # Manufacturing
 
-[Install and Manage Python](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python)
+[PCB Manufacturers](https://github.com/EricApgar/how-to-design-and-make-pcbs/wiki/PCB-Manufacturers)
 
-[Linux Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Linux-Basics)
-
-[Audio Recording Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Audio-Recording-Basics)
-
-[Camera Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Camera-Basics)
+[PCB Components](https://github.com/EricApgar/how-to-design-and-make-pcbs/wiki/PCB-Components)
 
 # Assembly
 
-[PCB Soldering](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Camera-Basics)
+[PCB Soldering](https://github.com/EricApgar/how-to-design-and-make-pcbs/wiki/PCB-Soldering)
