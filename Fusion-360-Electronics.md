@@ -26,3 +26,14 @@ How do you fix this?
 
 ## Ground Pours
 Always do a ground pour. Select the board outline and copy it to a polygon that you name "GND". Alternatively, you can free hand draw a polygon around your outline if you have a non-traditional board shape (like a circle that you made). Do this for the top and bottom layer. You'll probably have to place a via to connect those two ground planes.
+
+## Transistors
+When you place a standard NPN SOT-23 transistor, there are several options that come up for footprints: EBC and BEC. These are two different configurations for the Emitter, Base, and Collector ports on the transistor. Use the BEC configuration. I asked ChatGPT which one is more common and it was adamant that EBC was way more common, but I think it must have hallucinated. I found it surprisingly difficult to find information on these two configs and looking at the pinouts of several SMD transistors I noticed that they all had the "BEC" configuration. Long story short, always double check that the physical transistor chip will match the Fusion 360 Board Schematic footprint. As far as I can tell, the standard configuration for an SMD SOT-23 NPN Transistor is as follows:
+1. Orient the transistor so that the middle pin is at the top, and the two edge pins are at the bottom.
+2. The left pin is the Base, the middle is the Collector, and the right pin is the Emitter.
+3. This could be different for an PNP tranistor???
+
+You apparently can also check with a multimeter.
+1. Put the multimeter in continuity mode (beeps when connected to same point).
+2. You should get a reading when the positive lead is on the Base and the negative lead on the Emitter or Collector (for an NPN transistor).
+3. The multimeter won't necessarily beep, but it should show a difference from no connection.
