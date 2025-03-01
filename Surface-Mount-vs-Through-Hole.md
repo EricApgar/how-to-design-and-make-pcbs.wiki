@@ -4,6 +4,7 @@ Below are the Pros/Cons of **Surface Mounted PCBs** (contrasted to *Through Hole
 
 ## Pros of Surface Mounted
 * Much more compact final designs.
+    * The components are smaller so the board is smaller.
 * Much easier to assemble.
     * With a stencil, solder paste, and a hot plate (and maybe hot air rework station), assembling a board becomes a very straightforward and easy process.
         * You need a steady hand for placing the tiny parts onto the board, but it's still quicker and cleaner than trimming leads on components and soldering by hand.
