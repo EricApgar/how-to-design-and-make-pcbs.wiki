@@ -2,7 +2,7 @@ There are two types of PCBs: Surface Mounted (SMT/SMD) and Through Hole.
 
 Below are the Pros/Cons of **Surface Mounted PCBs** (contrasted to *Through Hole*).
 
-## Pros of Surface Mounted
+## Pros
 * Much more compact final designs.
     * The components are smaller so the board is smaller.
 * Much easier to assemble.
@@ -16,7 +16,7 @@ Below are the Pros/Cons of **Surface Mounted PCBs** (contrasted to *Through Hole
         * The *circuit schematic* will be the same, but the *board schematic* will be drastically different. You will have to swap out the through hole components for their SMT though, which can be frustrating as sometimes your library in F360 may have a through hole part but not an equivalent SMT part.
         * The board schematic itself will need to be completely redesigned since all the components are different sizes and may have connection pads in different locations. Board design is by far the bigger effort of the two (schematic vs. board) in designing a PCB, so this is bad.
 
-## Cons of Surface Mounted
+## Cons
 * Harder to "debug" a circuit if something isn't working.
     * This is mostly because the parts are so tiny.
 * If you think a component is broken and you need to replace it, extracting a single component can be difficult.
