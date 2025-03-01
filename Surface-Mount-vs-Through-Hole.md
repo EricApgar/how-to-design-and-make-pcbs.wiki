@@ -13,8 +13,8 @@ Below are the Pros/Cons of **Surface Mounted PCBs** (contrasted to *Through Hole
     * There is a direct relationship to cleaner soldering and a more functional board.
 * If you plan on doing more than a single board, then SMT will save you time (and by extension money) in the long run.
     * If you do a "prototype" design that's through hole just to see if it works, then you basically have to redesign the whole board when you switch to SMT, which negates any time savings by doing a "prototype".
-        * The schematic will be the same. But you *will* have to swap out the through hole components for their SMT though, which can be frustrating as sometimes your library in F360 may have a through hole part but not an equivalent SMT part.
-        * The board itself though will need to be completely redesigned since all the components are different sizes and may have connection pads in different locations. Board design is by far the bigger effort of the two (schematic vs. board) in designing a PCB, so this is bad.
+        * The *circuit schematic* will be the same, but the *board schematic* will be drastically different. You will have to swap out the through hole components for their SMT though, which can be frustrating as sometimes your library in F360 may have a through hole part but not an equivalent SMT part.
+        * The board schematic itself will need to be completely redesigned since all the components are different sizes and may have connection pads in different locations. Board design is by far the bigger effort of the two (schematic vs. board) in designing a PCB, so this is bad.
 
 ## Cons of Surface Mounted
 * Harder to "debug" a circuit if something isn't working.
