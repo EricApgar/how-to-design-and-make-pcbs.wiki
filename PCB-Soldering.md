@@ -46,9 +46,25 @@ All pads for attaching components lie on the surface(s) of the board. There are 
 *Some components have a mixture of through hole and surface mount contact points with the through hole contacts usually being structural in nature and not for electrical connection.
 
 ## Soldering Hot Plate
-* Great for single side boards (or at least one side of single side boards).
-* Buy a small one on Amazon.
+This is a basically a block of aluminum that heats up like a frying pan and melts the solder by warming up the board.
+
+### Equipment
+* Hot Plate.
     * Amazon: TLBZK-1010 350W 110V Soldering Station Hot Plate.
+        * No complaints with this device - it works great.
+* Solder Paste.
+    * Chip Quik Solder Paste, Lead-free, RoHs.
+    * Any lead-free decent solder past works - make sure it's in a syringe for easy use.
+    * A very small amount of this goes a *very* long way - the syringe does not need to be large.
+* PCB Stencil.
+    * This should be available to buy when you order your PCB.
+    * Material: Stainless Steel - it's more expensive than the plastic and is 100% worth it. 
+    * Thickness: 4-5 mils.
+
+### Pros
+* Great for single side boards (or at least one side of single side boards).
+* Easy and Fast to assemble with a stencil.
+
 * Tutorial [here](https://www.youtube.com/watch?v=ZvmTMEJF3Bk&t=121s)
 
 ## Hot Air Rework Station
