@@ -69,7 +69,7 @@ This is a basically a block of aluminum that heats up like a frying pan and melt
         * No complaints with this device - it works great.
  
 ### Process
-1. Heat the station to 200 C.
+1. Heat the station to **200 C**.
 0. Use tweezers to place the PCB with its solder and components on the plate.
 0. Watch the plate until the solder "silvers".
     * It will let off flux vapor and turn from grey to silver in color.
