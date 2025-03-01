@@ -20,9 +20,9 @@ Below are the Pros/Cons of **Surface Mounted PCBs** (contrasted to *Through Hole
 * Harder to "debug" a circuit if something isn't working.
     * This is mostly because the parts are so tiny.
 * If you think a component is broken and you need to replace it, extracting a single component can be difficult.
-    * You'd have to use a hot plate to liquify all the solder on the board, and then use tweezers to replace the bad component while the board is still liquefied.
-    * This might actually be very easy, but I'm always vary of repeated reheating and cooling of the solder to swap out parts.
-        * I don't have a ton of support for this, just a bad feeling compared to through hole where you remove a component and can easily just psuh more solder on. I may be wrong though.
+    * You'd have to use a hot plate to liquify all the solder on the board, and then use tweezers to replace the bad component while the board is still liquefied. You may also lose solder as you remove the component.
+    * This might actually be easy, but I'm vary of repeated reheating and cooling of the solder to swap out parts.
+        * I don't have a ton of support for this, just a bad feeling compared to through hole where you remove a component and can easily just push more solder on. I may be wrong though.
 * More expensive.
     * A stencil is required for every single new board design to get the right amount of solder paste.
         * A stainless steel stencil from OSH stencils will cost about 15$ not including shipping.
