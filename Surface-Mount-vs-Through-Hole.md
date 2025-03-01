@@ -1,6 +1,6 @@
 There are two types of PCBs: Surface Mounted (SMT/SMD) and Through Hole.
 
-Below are the Pros/Cons of *Surface Mounted PCBs* (contrasted to Through Hole).
+Below are the Pros/Cons of **Surface Mounted PCBs** (contrasted to Through Hole).
 
 ## Pros of Surface Mounted
 * Much more compact final designs.
